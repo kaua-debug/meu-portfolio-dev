@@ -11,6 +11,9 @@
 
     <meta name="theme-color" content="#171519">
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 
@@ -24,109 +27,451 @@
 
 <body>
 
-    <main class="container">
+    <!--NAVEGAÇÃO-->
 
-        <!-- PERFIL -->
-        <header class="perfil">
+    <nav class="navbar">
+        <a href="#inicio" class="logo">
+            KG<span>.</span>
 
-            <img
-                class="foto"
-                src="Imagens/Imagens.jpg"
-                alt="Foto de perfil de Kauã Gonçalves"
-            >
+        </a>
 
-            <h1>Kauã Gonçalves</h1>
+        <button class="menu-toggle" aria-label="Abrir Menu" aria-expanded="false" aria-controls="nav-links">
+            <i class="fa-solid fa-bars"></i>
 
-            <p class="cargo">Desenvolvedor Web</p>
+        </button>
 
-            <!-- REDES SOCIAIS -->
-            <nav class="redes" aria-label="Redes sociais">
+        <div class="nav-links" id="nav-links">
+            <a href="#inicio">Inicio</a>
+            <a href="#sobre">Sobre mim</a>
+            <a href="#habilidades">Habilidades</a>
+            <a href="#projetos">Projetos</a>
+            <a href="#experiencia">Experiência</a>
+            <a href="#contato" class="nav-contact">Contato</a>
+        </div>
 
-                <a
-                    href="https://github.com/kaua-debug"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="GitHub"
-                >
-                    <i class="fa-brands fa-github"></i>
-                </a>
+    </nav>
 
-                <a
-                    href="https://www.instagram.com/gonz.k_/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    aria-label="Instagram"
-                >
-                    <i class="fa-brands fa-instagram"></i>
-                </a>
 
-                <a
-                    href="mailto:kauagoncalves.ipms25@gmail.com"
-                    aria-label="E-mail"
-                >
-                    <i class="fa-regular fa-envelope"></i>
-                </a>
+    <main>
+        <!-- INICIO-->
+         <section class="section-hero" id="inicio">
 
-            </nav>
+            <div class="hero-content reveal">
 
-        </header>
+                <span class="disponibilidade">
+                    <span class="status-dot"></span>
+                    Desenvolvedor Web em formação
+                </span>
 
-        <!-- PROJETOS -->
-        <section class="projetos">
+                <p class="intro">Olá, eu sou</p>
+                <h1> Kauã <span>Gonçalves</span> </h1>
+                <h2>Construindo meu caminho na tecnologia</h2>
 
-            <h2>Meus projetos</h2>
+                <p class="hero-description">
+                    Sou apaixonado por tecnologia e desenvolvimento.
+                    Busco transformar ideias em experiências digitais,
+                    enquanto evoluo minhas habilidades e desenvolvo
+                    novos projetos.
+                </p>
 
-            <a
-                class="cartao"
-                href="https://github.com/kaua-debug/crawler-js"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                <span class="icone">🍅</span>
-                <span class="nome-projeto">Crawler</span>
-                <span class="seta">↗</span>
+                <div class="hero-buttons">
+                    <a href="#projetos" class="btn btn-primary">
+                        Conheça meus projetos
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+                    <a href="#contato" class="btn btn-outline">
+                        Entre em contato
+                    </a>
+                </div>
+                   
+                <div class="hero-socials">
+                     <a href="https://github.com/kaua-debug"
+                     target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                     <i class="fa-brands fa-github"></i>
+                    </a>
+
+                    <a href="https://www.instagram.com/gonz.k_/"
+                       target="_blank" rel="noopener noreferrer"
+                       aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+
+                     <a href="mailto:kauagoncalves.ipms25@gmail.com"
+                       aria-label="E-mail">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+
+                </div>
+
+            </div>
+
+            <div class="hero-image reveal">
+                <div class="image-glow"></div>
+
+                <img src="Imagens/Imagens.jpg" alt="Foto de Kauã Gonçalves" class="profile-image">
+                <div class="image-tag">
+                <i class="fa-solid fa-code"></i>
+                Desenvolvedor Web
+                </div>
+
+            </div>
+
+             <a href="#sobre" class="scroll-indicator">
+                <i class="fa-solid fa-arrow-down"></i>
+                Role para explorar
             </a>
 
-            <a
-                class="cartao"
-                href="https://github.com/kaua-debug/projeto_next01"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                <span class="icone">🛍️</span>
-                <span class="nome-projeto">Loja virtual - Next</span>
-                <span class="seta">↗</span>
-            </a>
+         </section>
 
-            <a
-                class="cartao"
-                href="https://github.com/kaua-debug"
-                target="_blank"
-                rel="noopener noreferrer"
-            >
-                <span class="icone">💻</span>
-                <span class="nome-projeto">Todos os meus projetos</span>
-                <span class="seta">↗</span>
-            </a>
+         <!--Sobre mim-->
+        
+         <section class="section about" id="sobre">
+            <div class="section-heading reveal">
+                <span class="section-label">01 Sobre mim</span>
+                <h2>Conheça um pouco da minha <span>trajetória</span></h2>
+            </div>
 
-            <a
-                class="cartao"
-                href="mailto:kauagoncalves.ipms25@gmail.com"
-            >
-                <span class="icone">✉️</span>
-                <span class="nome-projeto">Entre em contato</span>
-                <span class="seta">↗</span>
+
+            <div class="about-content reveal">
+
+
+                <div class="about-text">
+
+                    <p>
+                        Olá! Meu nome é <strong>Kauã Gonçalves</strong>.
+                        Tenho interesse em tecnologia, programação
+                        e desenvolvimento de soluções digitais.
+                    </p>
+
+                    <p>
+                        Minha trajetória começou com o contato com
+                        desenvolvimento de software, onde tive a
+                        oportunidade de aprender conceitos de
+                        HTML, CSS e fundamentos de programação.
+                    </p>
+
+                       <p>
+                        Também adquiri experiência profissional em
+                        ambiente corporativo, desenvolvendo organização,
+                        comunicação, responsabilidade e trabalho em equipe.
+                    </p>
+
+                    <p>
+                        Meu objetivo é continuar aprendendo, aprimorando
+                        minhas habilidades e construindo projetos que
+                        representem minha evolução na área de tecnologia.
+                    </p>
+
+            </div>
+
+            <div class="about-card">
+                <div class="about-icon">
+                    <i class="fa-solid fa-laptop-code"></i>
+
+                </div>
+                <h3>Em constante evolução</h3>
+
+                <p>
+
+                        Aprender, praticar e transformar conhecimento
+                        em projetos reais.
+                </p>
+
+                <div class="about-line"></div>
+
+                <span>TECNOLOGIA • APRENDIZADO • DESENVOLVIMENTO</span>
+
+            </div>
+
+         </div>
+
+     </section>
+
+     <!--Habilidades-->
+
+        <section class="section skills" id="habilidades">
+
+            <div class="section-heading reveal">
+                <span class="section-label">02 Habilidades</span>
+                <h2>Tecnologias que fazem parte da minha <span>jornada</span></h2>
+                <p>Ferramentas e conhecimentos que venho desenvolvendo</p>
+            </div>
+
+            <div class="skills-grid">
+
+
+                <div class="skill-card reveal">
+                    <i class="fa-brands fa-html5 html"></i>
+                    <h3>HTML5</h3>
+                    <p>Estruturação de páginas web.</p>
+                </div>
+
+                   <div class="skill-card reveal">
+                    <i class="fa-brands fa-css3-alt css"></i>
+                    <h3>CSS3</h3>
+                    <p>Estilização e responsividade.</p>
+                </div>
+
+                    <div class="skill-card reveal">
+                    <i class="fa-brands fa-js js"></i>
+                    <h3>JavaScript</h3>
+                    <p>Fundamentos e interatividade.</p>
+                </div>
+
+                <div class="skill-card reveal">
+                    <i class="fa-brands fa-git-alt git"></i>
+                    <h3>Git</h3>
+                    <p>Controle de versão</p>
+                </div>
+
+                <div class="skill-card reveal">
+
+                    <i class="fa-brands fa-github github"></i>
+                    <h3>GitHub</h3>
+                    <p>Versionamento e Projetos</p>
+
+                </div>
+
+                <div class="skill-card reveal">
+
+                    <i class="fa-solid fa-code vscode"></i>
+                    <h3>VS Csode</h3>
+                    <p>Ambiente de Desenvolvimento</p>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+        <!--Projeyos-->
+
+        <section class="section projects" id="projetos">
+
+            <div class="section-heading reveal">
+
+                <span class="section-label">03 - Portfólio</span>
+                <h2>Projetos que representam minha <span>evolução.</span></h2>
+                <p>Alguns dos projetos que desenvolvi e venho aprimorando</p>
+
+            </div>
+
+            <div class="projects-grid">
+
+                <article class="project-card reveal">
+
+                    <div class="project-top">
+
+                        <div class="project-icon">
+                            
+                            <i class="fa-solid fa-spider"></i>
+
+                        </div>
+
+                        <a href="https://github.com/kaua-debug/crawler-js" 
+                        target="_blank" rel="noopener noreferrer"
+                        aria-label="Ver código do Crawlrt">
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                        </a>
+                    </div>
+                    
+                    <span class="projects-type">Projeto 01</span>
+
+                    <h3>Crawler JS</h3>
+
+                     <p>
+                        Projeto de desenvolvimento utilizando JavaScript,
+                        com foco em lógica de programação e automação
+                        de tarefas de coleta de informações.
+                    </p>
+
+                    <div class="tech-list">
+                        <span>JavaScript</span>
+                        <span>Node.js</span>
+
+                    </div>
+
+                     <a href="https://github.com/kaua-debug/crawler-js"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        Explorar projeto <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+
+
+
+                </article>
+
+                <article class="project-card reveal">
+                    
+                    <div class="project-top">
+
+                        <div class="project-icon">
+                            <i class="fa-solid fa-bag-shopping"></i>
+                        </div>
+                        
+                          <a href="https://github.com/kaua-debug/projeto_next01"
+                           target="_blank" rel="noopener noreferrer"
+                           aria-label="Ver código da loja virtual">
+                            <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                          </a>
+                    </div>
+
+                    <span class="projects-type">Projeto 02</span>
+
+                    <h3>Loja Virtual</h3>
+
+                      <p>
+                        Projeto voltado ao desenvolvimento de uma
+                        experiência de comércio eletrônico, explorando
+                        conceitos de desenvolvimento web.
+                     </p>
+
+                     <div class="tech-list">
+                        <span>Next.js</span>
+                        <span>JavaScript</span>
+                     </div>
+
+                     <a href="https://github.com/kaua-debug/projeto_next01"
+                       target="_blank" rel="noopener noreferrer"
+                       class="project-link">
+                        Explorar projeto <i class="fa-solid fa-arrow-right"></i>
+                     </a>
+
+                </article>
+                
+            </div>
+
+            <a href="https://github.com/kaua-debug"
+               target="_blank" rel="noopener noreferrer"
+               class="all-projects reveal">
+                <i class="fa-brands fa-github"></i>
+                Ver todos os projetos no GitHub
             </a>
 
         </section>
 
-        <!-- RODAPÉ -->
-        <footer>
-            <p>Desenvolvido por Kauã Gonçalves © 2026</p>
-        </footer>
+        <!--Experiência-->
+        <section class="section experience" id="experiencia">
+
+            <div class="section-heading reveal">
+                <span class="section-label">04 — EXPERIÊNCIA</span>
+                <h2>Minha trajetória <span>profissional.</span></h2>
+                <p>Experiências que contribuíram para meu desenvolvimento.</p>
+            </div>
+
+            <div class="timeline">
+
+                <article class="timeline-item reveal">
+
+                    <div class="timeline-marker"></div>
+
+                    <div class="timeline-card">
+                        <span class="timeline-date">EXPERIÊNCIA EM TECNOLOGIA</span>
+
+                        <h3>ALELL</h3>
+
+                        <span class="timeline-role">
+                            Programador de Software Trainee
+                        </span>
+
+                        <p>
+                            Contato com desenvolvimento front-end e
+                            back-end, fundamentos de programação,
+                            HTML, CSS e atividades práticas.
+                        </p>
+
+                    </div>
+
+                    </article>
+
+
+                <article class="timeline-item reveal">
+
+                    <div class="timeline-marker"></div>
+
+                    <div class="timeline-card">
+                        <span class="timeline-date">EXPERIÊNCIA CORPORATIVA</span>
+
+                        <h3>SOTREQ</h3>
+
+                        <span class="timeline-role">
+                            Jovem Aprendiz — Setor de Peças
+                        </span>
+
+                        <p>
+                            Suporte administrativo, atendimento via
+                            WhatsApp, organização de informações e
+                            apoio às atividades da equipe.
+                        </p>
+
+                    </div>
+
+                </article>
+
+            </div>
+  
+                
+
+        </section>
+
+             <!-- CONTATO -->
+        <section class="section contact" id="contato">
+
+            <div class="contact-card reveal">
+
+                <span class="section-label">05 — CONTATO</span>
+
+                <h2>Vamos conversar sobre <span>tecnologia?</span></h2>
+
+                <p>
+                    Estou aberto a oportunidades, novos desafios,
+                    conexões profissionais e projetos.
+                </p>
+
+                <a href="mailto:kauagoncalves.ipms25@gmail.com"
+                   class="btn btn-primary">
+                    <i class="fa-regular fa-envelope"></i>
+                    Enviar mensagem
+                </a>
+
+                <div class="contact-socials">
+
+                    <a href="https://github.com/kaua-debug"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-github"></i>
+                        GitHub
+                    </a>
+
+                    <a href="https://www.instagram.com/gonz.k_/"
+                       target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-instagram"></i>
+                        Instagram
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
 
     </main>
 
+
+        <!--Rodapé-->
+
+        <footer class="footer">
+
+                <a href="#inicio" class="back-top" aria-label="Voltar ao top">
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+
+        </footer>
+
+   
 </body>
 </html>
     
