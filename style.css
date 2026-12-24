@@ -247,8 +247,8 @@ button {
 }
 
 .hero-buttons {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(2, max-content);
     gap: 13px;
     margin-top: 30px;
 }
@@ -909,7 +909,16 @@ button:focus-visible {
         margin-right: auto;
     }
 
-    .hero-buttons,
+    .hero-buttons {
+    grid-template-columns: 1fr;
+    justify-content: center;
+    }
+
+    .hero-buttons .btn {
+        width: 100%;
+        justify-content: center;
+    }
+
     .hero-socials {
         justify-content: center;
     }
